@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Tee Time | Fairway Ridge Golf Club</title>
+    <meta name="description" content="Book your tee time at Fairway Ridge Golf Club online. Request your preferred date and time for an unforgettable round.">
+    <!-- Favicon Placeholder -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⛳</text></svg>">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Shared Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="container">
+        <a href="index.html" class="navbar-brand">Fairway<span>Ridge</span></a>
+        <button class="mobile-menu-btn" aria-label="Toggle navigation">☰</button>
+        <ul class="nav-links">
+            <li><a href="course.html" class="nav-link">Course</a></li>
+            <li><a href="booking.html" class="nav-link active">Tee Times</a></li>
+            <li><a href="rules.html" class="nav-link">Rules</a></li>
+            <li><a href="events.html" class="nav-link">Events</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<main>
+    <!-- Page Header -->
+    <section class="hero" style="height: 40vh; min-height: 300px;">
+        <div class="hero-content">
+            <h1 class="hero-title animate-on-scroll">Book a Tee Time</h1>
+            <p class="hero-subtitle animate-on-scroll">Secure your spot on the course.</p>
+        </div>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section class="section">
+        <div class="container" style="max-width: 600px;">
+            <div class="card animate-on-scroll" style="box-shadow: var(--shadow-lg);">
+                <div class="card-body" style="padding: 2.5rem;">
+                    
+                    <div id="successMessage" class="alert alert-success" style="text-align: center;">
+                        <h3 class="mb-2" style="font-family: var(--font-sans); color: #0f5132;">Request Received!</h3>
+                        <p>Thanks, we'll confirm shortly via email or phone.</p>
+                    </div>
+
+                    <form id="bookingForm">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Full Name</label>
+                            <input type="text" id="name" name="name" class="form-control" required placeholder="John Doe">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input type="email" id="email" name="email" class="form-control" required placeholder="john@example.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone" class="form-label">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" class="form-control" required placeholder="(555) 123-4567">
+                        </div>
+
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                            <div class="form-group">
+                                <label for="date" class="form-label">Preferred Date</label>
+                                <input type="date" id="date" name="date" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time" class="form-label">Preferred Time</label>
+                                <input type="time" id="time" name="time" class="form-control" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="players" class="form-label">Number of Players</label>
+                            <select id="players" name="players" class="form-control" required>
+                                <option value="" disabled selected>Select players</option>
+                                <option value="1">1 Player</option>
+                                <option value="2">2 Players</option>
+                                <option value="3">3 Players</option>
+                                <option value="4">4 Players</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Request Tee Time</button>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <h4 class="footer-title">Fairway Ridge</h4>
+                <p>Experience premier public golf. <br>Your perfect round awaits.</p>
+            </div>
+            <div>
+                <h4 class="footer-title">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="course.html">Course Overview</a></li>
+                    <li><a href="booking.html">Book a Tee Time</a></li>
+                    <li><a href="rules.html">Rules & Etiquette</a></li>
+                    <li><a href="events.html">Upcoming Events</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="footer-title">Contact</h4>
+                <ul class="footer-links">
+                    <li>123 Fairway Drive, Greensville</li>
+                    <li>(555) 123-4567</li>
+                    <li>info@fairwayridge.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Fairway Ridge Golf Club. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+<!-- CHATBOT_WIDGET_PLACEHOLDER: paste n8n chat embed <link> and <script> tags here -->
+
+<!-- Shared JavaScript -->
+<script src="main.js"></script>
+</body>
+</html>

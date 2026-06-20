@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Fairway Ridge Golf Club</title>
+    <meta name="description" content="Get in touch with Fairway Ridge Golf Club. Find our address, hours of operation, and contact form.">
+    <!-- Favicon Placeholder -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⛳</text></svg>">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Shared Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="container">
+        <a href="index.html" class="navbar-brand">Fairway<span>Ridge</span></a>
+        <button class="mobile-menu-btn" aria-label="Toggle navigation">☰</button>
+        <ul class="nav-links">
+            <li><a href="course.html" class="nav-link">Course</a></li>
+            <li><a href="booking.html" class="nav-link">Tee Times</a></li>
+            <li><a href="rules.html" class="nav-link">Rules</a></li>
+            <li><a href="events.html" class="nav-link">Events</a></li>
+            <li><a href="contact.html" class="nav-link active">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<main>
+    <!-- Page Header -->
+    <section class="hero" style="height: 40vh; min-height: 300px;">
+        <div class="hero-content">
+            <h1 class="hero-title animate-on-scroll">Contact Us</h1>
+            <p class="hero-subtitle animate-on-scroll">We'd love to hear from you.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section">
+        <div class="container">
+            <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 4rem;">
+                
+                <!-- Contact Info -->
+                <div class="animate-on-scroll">
+                    <h2 class="section-title" style="margin-bottom: 2rem;">Get In Touch</h2>
+                    
+                    <div style="margin-bottom: 2rem;">
+                        <h4 class="text-primary mb-1">Address</h4>
+                        <p>123 Fairway Drive<br>Greensville, State 12345</p>
+                    </div>
+
+                    <div style="margin-bottom: 2rem;">
+                        <h4 class="text-primary mb-1">Contact Details</h4>
+                        <p>Phone: <a href="tel:5551234567">(555) 123-4567</a><br>
+                        Email: <a href="mailto:info@fairwayridge.com">info@fairwayridge.com</a></p>
+                    </div>
+
+                    <div style="margin-bottom: 2rem;">
+                        <h4 class="text-primary mb-1">Hours of Operation</h4>
+                        <p><strong>Pro Shop & Course:</strong><br>
+                        Monday - Sunday: 6:30 AM - Sunset</p>
+                        <p><strong>Clubhouse Grill:</strong><br>
+                        Monday - Sunday: 11:00 AM - 9:00 PM</p>
+                    </div>
+
+                    <div>
+                        <h4 class="text-primary mb-1">Follow Us</h4>
+                        <div style="display: flex; gap: 1rem;">
+                            <a href="#" style="background-color: var(--color-primary); color: var(--color-white); padding: 0.5rem 1rem; border-radius: var(--border-radius);">Facebook</a>
+                            <a href="#" style="background-color: var(--color-primary); color: var(--color-white); padding: 0.5rem 1rem; border-radius: var(--border-radius);">Instagram</a>
+                            <a href="#" style="background-color: var(--color-primary); color: var(--color-white); padding: 0.5rem 1rem; border-radius: var(--border-radius);">Twitter</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form and Map -->
+                <div class="animate-on-scroll">
+                    <div class="card" style="box-shadow: var(--shadow-md); margin-bottom: 2rem;">
+                        <div class="card-body">
+                            <h3 class="mb-3 text-primary">Send a Message</h3>
+                            <form>
+                                <div class="form-group">
+                                    <label for="contact-name" class="form-label">Name</label>
+                                    <input type="text" id="contact-name" class="form-control" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="contact-email" class="form-label">Email</label>
+                                    <input type="email" id="contact-email" class="form-control" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="contact-message" class="form-label">Message</label>
+                                    <textarea id="contact-message" class="form-control" rows="4" required></textarea>
+                                </div>
+                                <button type="button" class="btn btn-primary">Send Message</button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Map Placeholder -->
+                    <div class="img-placeholder" style="height: 250px; border-radius: var(--border-radius);">
+                        <span>[Google Maps Embed Placeholder]</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <h4 class="footer-title">Fairway Ridge</h4>
+                <p>Experience premier public golf. <br>Your perfect round awaits.</p>
+            </div>
+            <div>
+                <h4 class="footer-title">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="course.html">Course Overview</a></li>
+                    <li><a href="booking.html">Book a Tee Time</a></li>
+                    <li><a href="rules.html">Rules & Etiquette</a></li>
+                    <li><a href="events.html">Upcoming Events</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="footer-title">Contact</h4>
+                <ul class="footer-links">
+                    <li>123 Fairway Drive, Greensville</li>
+                    <li>(555) 123-4567</li>
+                    <li>info@fairwayridge.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Fairway Ridge Golf Club. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+<!-- CHATBOT_WIDGET_PLACEHOLDER: paste n8n chat embed <link> and <script> tags here -->
+
+<!-- Shared JavaScript -->
+<script src="main.js"></script>
+</body>
+</html>
